@@ -1,0 +1,7 @@
+# Keep scripts and the Makefile usable when checked out on Windows.
+* text=auto
+*.sh        text eol=lf
+Makefile    text eol=lf
+*.c         text eol=lf
+*.h         text eol=lf
+*.md        text eol=lf

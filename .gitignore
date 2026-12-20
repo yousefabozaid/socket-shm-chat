@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.o
+*.so
+*.a
+*.out
+
+# Generated raylib sources pulled in by setup/build scripts
+third_party/raylib/
+
+# Editor/OS noise
+.DS_Store
+.vscode/
+*.swp
